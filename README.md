@@ -1,8 +1,12 @@
 <div align="center">
 
-# Lead Consultant & Engineer — Generative AI
+# Gérôme Dexheimer
+
+### Lead Consultant & Engineer — Generative AI
 
 Long-time background in media design and performance marketing.
+
+[github@geromedexheimer.de](mailto:github@geromedexheimer.de)
 
 </div>
 
