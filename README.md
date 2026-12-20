@@ -2,11 +2,9 @@
 
 # Gérôme Dexheimer
 
-### Lead Consultant & Engineer — Generative AI
+### Lead Consultant & Engineer - Generative AI
 
 Long-time background in media design and performance marketing.
-
-[github@geromedexheimer.de](mailto:github@geromedexheimer.de)
 
 </div>
 
@@ -27,3 +25,9 @@ Built around a simple idea: your desktop tools should be programmable.
 **Run your coding agents from anywhere.**
 
 A control and automation layer for coding agents through messaging platforms. Live streaming, persistent memory, scheduled jobs, webhooks, sandboxed execution, background tasks and multi-agent workflows.
+
+---
+
+## Contact
+
+**[github@geromedexheimer.de](mailto:github@geromedexheimer.de)**
